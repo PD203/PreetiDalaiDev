@@ -46,10 +46,10 @@ import project8img2 from "@/assets/project8/p8(2).png";
 import project8img3 from "@/assets/project8/p8(3).png";
 import project8img4 from "@/assets/project8/p8(4).png";
 
-import project9img1 from "@/assets/project9/p9(1).jpg";
-import project9img2 from "@/assets/project9/p9(2).jpg";
-import project9img3 from "@/assets/project9/p9(3).jpg";
-import project9casestudy from "@/assets/project9/cover.jpg";
+import project9img1 from "@/assets/Project9/p9(1).jpg";
+import project9img2 from "@/assets/Project9/p9(2).jpg";
+import project9img3 from "@/assets/Project9/p9(3).jpg";
+import project9casestudy from "@/assets/Project9/cover.jpg";
 
 import project10img1 from "@/assets/project10/p10(1).jpg";
 import project10img2 from "@/assets/project10/p10(2).jpg";
