@@ -52,7 +52,7 @@ import project9img3 from "@/assets/Project9/p9(3).jpg";
 import project9casestudy from "@/assets/Project9/cover.jpg";
 
 import project10img1 from "@/assets/project10/p10(1).jpg";
-import project10img2 from "@/assets/project10/P10(2).jpg";
+import project10img2 from "@/assets/project10/p10(2).jpg";
 import project10img3 from "@/assets/project10/p10(3).jpg";
 
 export interface ProjectCaseStudy {
