@@ -1,6 +1,6 @@
 import { ArrowDown, Github, Linkedin, Mail, Download } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import profilePhoto from '@/assets/profile-front.jpeg';
+import profilePhoto from '@/assets/IMG_4086.jpg';
 import { motion } from 'framer-motion';
 import Resume from "@/assets/PreetiDalai_resume.pdf";
 
@@ -34,7 +34,7 @@ const Hero = () => {
                 <br />
                 <span className="text-accent">DALAI</span>
               </h1>
-              <p className="text-xl text-text-light/90 font-medium">UI/UX DEVELOPER</p>
+              <p className="text-xl text-text-light/90 font-medium">UI/UX DEVELOPER at CLINO HEALTH INNOVATION</p>
             </motion.div>
 
             <motion.p

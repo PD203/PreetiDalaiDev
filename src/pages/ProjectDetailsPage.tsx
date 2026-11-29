@@ -6,6 +6,7 @@ import Footer from '@/components/sections/Footer';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Dialog, DialogContent, DialogTrigger } from '@/components/ui/dialog';
+import ProjectCaseStudy from '@/components/sections/ProjectCaseStudy';
 import { projects } from '@/lib/project-data';
 
 const ProjectDetailsPage = () => {
@@ -46,7 +47,7 @@ const ProjectDetailsPage = () => {
         {/* Project Details */}
         <section className="pb-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <div className="grid grid-cols-1 gap-12">
               {/* Left Section - Image Gallery */}
               <div className="space-y-6">
                 {/* Main Preview with Arrows */}
@@ -102,16 +103,28 @@ const ProjectDetailsPage = () => {
                   {project.video && (
                     <Dialog>
                       <DialogTrigger asChild>
-                        <button className="w-20 h-20 rounded-lg overflow-hidden border-2 border-border hover:border-primary/50 transition-all bg-muted flex items-center justify-center group">
-                          <Play
-                            size={24}
-                            className="text-primary group-hover:scale-110 transition-transform"
+                        <button className="relative w-20 h-20 rounded-lg overflow-hidden border-2 border-border hover:border-primary/50 transition-all bg-muted group">
+                          <img
+                            src={project.images[0]}
+                            alt={`${project.title} video thumbnail`}
+                            className="w-full h-full object-cover"
                           />
+                          <span className="absolute inset-0 flex items-center justify-center bg-black/20">
+                            <Play
+                              size={24}
+                              className="text-white drop-shadow group-hover:scale-110 transition-transform"
+                            />
+                          </span>
                         </button>
                       </DialogTrigger>
                       <DialogContent className="max-w-4xl">
                         <div className="aspect-video bg-muted rounded-lg">
-                          <video className="w-full h-full" controls autoPlay>
+                          <video
+                            className="w-full h-full"
+                            controls
+                            autoPlay
+                            poster={project.images[0]}
+                          >
                             <source src={project.video} type="video/mp4" />
                             Your browser does not support the video tag.
                           </video>
@@ -120,6 +133,7 @@ const ProjectDetailsPage = () => {
                     </Dialog>
                   )}
                 </div>
+
               </div>
 
               {/* Right Section - Project Details */}
@@ -212,6 +226,9 @@ const ProjectDetailsPage = () => {
                   )}
                 </div>
               </div>
+            </div>
+            <div className="mt-12">
+              <ProjectCaseStudy title={project.title} media={project.caseStudy} />
             </div>
           </div>
         </section>

@@ -9,7 +9,7 @@ const Footer = () => {
     { icon: <Linkedin size={20} />, href: 'https://www.linkedin.com/in/preeti-dalai-06303b273/', label: 'LinkedIn' },
     { 
       icon: <Mail size={20} />, 
-      href: 'https://mail.google.com/mail/?view=cm&fs=1&to=preetidalai940@gmail.com', 
+      href: 'https://mail.google.com/mail/?view=cm&fs=1&to=preetidalai558@gmail.com', 
       label: 'Email' 
     }
   ];
@@ -79,8 +79,8 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-semibold mb-4">Get In Touch</h3>
             <div className="space-y-2 text-text-light/80">
-              <p>preetidalai940@gmail.com</p>
-              <p>Raipur, Chhattisgarh, India</p>
+              <p>preetidalai558@gmail.com</p>
+              <p>Bhubaneswar, Odisha, India</p>
             </div>
           </div>
         </div>

@@ -10,7 +10,7 @@ const About = () => {
     { label: 'Degree', value: 'Bachelor of Computer Applications' },
     { label: 'Freelance', value: 'Available' },
     { label: 'Email', value: 'preetidalai558@gmail.com' },
-    { label: 'Address', value: 'Bhuvaneswar, India' }
+    { label: 'Address', value: 'Bhubaneswar, Odisha, India' }
   ];
 
   return (
